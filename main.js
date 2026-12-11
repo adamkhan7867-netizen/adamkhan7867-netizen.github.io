@@ -22,6 +22,8 @@ document.querySelectorAll('.nav-toggle').forEach(btn => {
 
   function open(src, alt) {
     last = document.activeElement;
+    // A modal pop-up sits in the top layer, so the lightbox must open inside it to show on top
+    (document.querySelector('dialog[open]') || document.body).appendChild(lb);
     img.src = src; img.alt = alt || ''; img.className = 'fit';
     zoom.textContent = 'Actual size';
     cap.textContent = alt || '';
@@ -40,7 +42,7 @@ document.querySelectorAll('.nav-toggle').forEach(btn => {
   });
   lb.querySelector('.lb-close').addEventListener('click', close);
   lb.addEventListener('click', e => { if (e.target === lb || e.target.classList.contains('lb-img')) close(); });
-  document.addEventListener('keydown', e => { if (e.key === 'Escape' && lb.classList.contains('open')) close(); });
+  document.addEventListener('keydown', e => { if (e.key === 'Escape' && lb.classList.contains('open')) { e.preventDefault(); close(); } });
 
   document.querySelectorAll('[data-zoom]').forEach(el => {
     const target = el.querySelector('img') || el;
@@ -163,3 +165,33 @@ document.querySelectorAll('table[data-collapse]').forEach(table => {
     if (b && b.dataset.filter !== 'all' && table.dataset.collapsed === 'true') btn.click();
   });
 });
+
+// "More examples" pop-up. Links and URLs pointing at a section inside it open it there,
+// so deep links from the home page (e.g. caldwell.html#handover) still land on the content.
+(function () {
+  const dlg = document.getElementById('more');
+  if (!dlg) return;
+  const show = id => {
+    const t = id && document.getElementById(id);
+    if (!t || !(t === dlg || dlg.contains(t))) return false;
+    if (!dlg.open) dlg.showModal();
+    if (t === dlg) dlg.scrollTop = 0; else t.scrollIntoView();
+    return true;
+  };
+  document.addEventListener('click', e => {
+    const a = e.target.closest('a[href^="#"], [data-more]');
+    if (!a) return;
+    const id = a.hasAttribute('data-more') ? 'more' : decodeURIComponent(a.getAttribute('href').slice(1));
+    if (show(id)) { e.preventDefault(); history.replaceState(null, '', '#' + id); }
+  });
+  dlg.querySelector('.more-close').addEventListener('click', () => dlg.close());
+  dlg.addEventListener('click', e => { if (e.target === dlg) dlg.close(); });
+  dlg.addEventListener('cancel', e => { if (document.querySelector('.lightbox.open')) e.preventDefault(); });
+  dlg.addEventListener('close', () => {
+    const t = document.getElementById(decodeURIComponent(location.hash.slice(1)));
+    if (t && (t === dlg || dlg.contains(t))) history.replaceState(null, '', location.pathname + location.search);
+  });
+  const fromHash = () => show(decodeURIComponent(location.hash.slice(1)));
+  window.addEventListener('hashchange', fromHash);
+  if (document.readyState === 'complete') fromHash(); else window.addEventListener('load', fromHash);
+})();

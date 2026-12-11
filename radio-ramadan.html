@@ -8,7 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=5">
+<link rel="stylesheet" href="styles.css?v=6">
 </head>
 <body>
 
@@ -35,9 +35,8 @@
 
 <div class="wrap">
   <article class="card lift">
-    <span class="tag soft">Project summary</span>
-    <h2>My role: discovery through to test design and handover</h2>
-    <p class="intro">I gathered requirements from management, sponsors and the production team, mapped the current and proposed process, and wrote a business case for standardising the station's existing Trello board. I then defined the user stories and test scenarios, and built a working Trello prototype of the new workflow.</p>
+    <span class="tag soft">Project snapshot</span>
+    <dl class="snapshot"><div><dt>Problem</dt><dd>Every advert passed through sales, scripting, production, client approval and scheduling. Nobody could easily see who had agreed, where a script was, or whether the client had signed off.</dd></div><div><dt>My role</dt><dd>Volunteer Business Analyst, from discovery through to test design and handover.</dd></div><div><dt>Timeframe</dt><dd>June to December 2025.</dd></div><div><dt>Outcome</dt><dd>I recommended standardising the station’s existing Trello board and built a working prototype. The pilot is pending and the tests haven’t been run yet.</dd></div></dl>
     <div class="stats">
       <div class="stat"><b>7</b><span>Process stages mapped</span></div>
       <div class="stat"><b>19</b><span>User stories across 3 epics</span></div>
@@ -65,17 +64,7 @@
 </div>
 
 <nav class="subnav" aria-label="Sections">
-  <div class="wrap">
-    <a href="#discovery">Discovery</a>
-    <a href="#business-case">Business case</a>
-    <a href="#as-is">As-is process</a>
-    <a href="#to-be">To-be process</a>
-    <a href="#use-case">Use cases</a>
-    <a href="#prototype">Trello prototype</a>
-    <a href="#stories">User stories</a>
-    <a href="#tests">Test scenarios</a>
-    <a href="#handover">Handover</a>
-  </div>
+  <div class="wrap"><a href="#discovery">Discovery</a><a href="#as-is">As-is process</a><a href="#to-be">To-be process</a><a href="#prototype">Trello prototype</a><a href="#stories">User stories</a><a href="#tests">Test scenarios</a><a href="#more">More examples</a><a href="#reflection">Reflection</a></div>
 </nav>
 
 <main class="wrap">
@@ -103,27 +92,7 @@
       <div class="tile"><span class="tile-ic"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg></span><b>Broadcast details</b><span>Dates and frequency for each advert.</span></div>
     </div>
     <p class="note-line">Sources: discovery notes, the 2026 sales report and tariff, and the team’s Trello board. A sample card with an unticked approval checklist was early evidence that sign-off wasn’t being recorded.</p>
-  </section>
-
-  <section id="business-case">
-    <p class="eyebrow"><a class="phase-tag" href="index.html#lc-initiation">01 Initiation</a>Business case</p>
-    <h2 class="section-title">Fix the tool they already use</h2>
-    <p class="section-lede">Three options compared on fit, benefit, effort and cost, with benefits to be measured in a pilot rather than claimed.</p>
-    <div class="options">
-      <div class="option">
-        <h4>1 · Keep the current approach</h4>
-        <p>No setup effort, but ownership, deadlines and approval checks stay unclear.</p>
-      </div>
-      <div class="option pick">
-        <span class="chip pass">Recommended</span>
-        <h4 style="margin-top:8px">2 · Standardise the existing Trello workflow</h4>
-        <p>Agree card fields, a named owner, next action and due date, and stage checklists for requirements and approvals. Builds on a tool the team already knows.</p>
-      </div>
-      <div class="option">
-        <h4>3 · Introduce a separate system</h4>
-        <p>Could add reporting and automation, but needs selection, migration, training and subscriptions. The evidence did not justify it for one campaign.</p>
-      </div>
-    </div>
+    <div class="fourpart"><div><h4>What it is</h4><p>The journey of an advert through seven stages and five roles, from enquiry to on air.</p></div><div><h4>Why it was needed</h4><p>The hand-offs were hard to see: who said yes, script status, client sign-off, deadlines.</p></div><div class="decision"><h4>A decision I made</h4><p>I treated the team’s Trello board as evidence. A card with an unticked approval checklist showed that sign-off wasn’t being recorded.</p></div><div><h4>What it led to</h4><p>Recorded approvals became a control in the to-be process.</p></div></div>
   </section>
 
   <section id="as-is">
@@ -133,6 +102,7 @@
       <div class="img-wrap" data-zoom><img src="assets/radio-ramadan/as-is-process.png" alt="As-is BPMN swimlane of the Radio Ramadan sponsorship and advertising process" loading="lazy"></div>
       <figcaption><b>As-is sponsorship and advertising process (BPMN)</b>Four lanes: sponsor, sales and advertising, script and production, and broadcast scheduling. The Trello board tracked broad stages, but nothing checked that the brief was complete or that approvals were recorded before work moved on.</figcaption>
     </figure>
+    <div class="fourpart"><div><h4>What it is</h4><p>The current process across four lanes: sponsor, sales, production and scheduling.</p></div><div><h4>Why it was needed</h4><p>To show where work moved on without the right checks.</p></div><div class="decision"><h4>A decision I made</h4><p>I mapped it alongside the Trello stages the team already used. That showed nothing checked the brief or the approvals before work moved on.</p></div><div><h4>What it led to</h4><p>The two gaps the new process closes: a brief-complete check and recorded approvals.</p></div></div>
   </section>
 
   <section id="to-be">
@@ -142,15 +112,7 @@
       <div class="img-wrap" data-zoom><img src="assets/radio-ramadan/to-be-process.png" alt="Proposed to-be BPMN swimlane for sponsorship and advertising" loading="lazy"></div>
       <figcaption><b>Proposed to-be process (BPMN)</b>One Trello card per booking, with a brief-complete gate before production, internal script approval, recorded client approval, and a check of the broadcast order before scheduling. Click to enlarge; this diagram is wide.</figcaption>
     </figure>
-  </section>
-
-  <section id="use-case">
-    <p class="eyebrow"><a class="phase-tag" href="index.html#lc-design">03 Design</a>Use cases</p>
-    <h2 class="section-title">Who does what in the new workflow</h2>
-    <figure class="figure">
-      <div class="img-wrap" data-zoom><img src="assets/radio-ramadan/to-be-use-case.png" alt="To-be UML use case diagram for Radio Ramadan advertising and sponsorship" loading="lazy"></div>
-      <figcaption><b>To-be use case diagram (UML)</b>Nineteen use cases in three groups (enquiry and booking, advert production and approval, and broadcast scheduling and oversight) across five actors. Each use case became a user story.</figcaption>
-    </figure>
+    <div class="fourpart"><div><h4>What it is</h4><p>The proposed process, with a brief gate, internal script approval, recorded client approval and a broadcast-order check.</p></div><div><h4>Why it was needed</h4><p>To stop adverts moving on without a complete brief or sign-off.</p></div><div class="decision"><h4>A decision I made</h4><p>I kept the team’s existing stages and added only what the gaps called for, plus the failure loops: incomplete briefs, rejected scripts and client changes.</p></div><div><h4>What it led to</h4><p>19 use cases, each of which became a user story.</p></div></div>
   </section>
 
   <section id="prototype">
@@ -173,6 +135,7 @@
       <div class="img-wrap" data-zoom><img src="assets/radio-ramadan/trello-board.png" alt="Wireframe of the proposed RR Adverts 2026 Trello board" loading="lazy"></div>
       <figcaption><b>Board wireframe</b>Designed in Draw.io before building the board, so the team could agree the lists and card contents first.</figcaption>
     </figure>
+    <div class="fourpart"><div><h4>What it is</h4><p>A working Trello board with one card per booking, moving across seven lists.</p></div><div><h4>Why it was needed</h4><p>The business case recommended fixing the tool they already used rather than buying a new one.</p></div><div class="decision"><h4>A decision I made</h4><p>I designed the board in Draw.io first, so the team could agree the lists and card contents before I built it.</p></div><div><h4>What it led to</h4><p>A board the station can adopt. Whether to adopt it is now their decision (HO-05).</p></div></div>
   </section>
 
   <section id="stories">
@@ -211,6 +174,7 @@
         </tbody>
       </table>
     </div>
+    <div class="fourpart"><div><h4>What it is</h4><p>19 stories across three epics, each traced to the use cases and discovery notes.</p></div><div><h4>Why it was needed</h4><p>The confirmed rules (30-second adverts, five-minute breaks, two-manager sign-off) had to be testable.</p></div><div class="decision"><h4>A decision I made</h4><p>I wrote the rules straight into the acceptance criteria. For example, a repeat-business discount needs a reason and Sales Manager approval.</p></div><div><h4>What it led to</h4><p>14 test scenarios, each traced to the stories it proves.</p></div></div>
   </section>
 
   <section id="tests">
@@ -244,30 +208,77 @@
         </tbody>
       </table>
     </div>
+    <div class="fourpart"><div><h4>What it is</h4><p>14 scenarios: positive, negative, boundary and control.</p></div><div><h4>Why it was needed</h4><p>The biggest risk was an advert reaching the client or the schedule without approval.</p></div><div class="decision"><h4>A decision I made</h4><p>I added control tests that try to break the approval gates, such as scheduling before the client approves (TC-14).</p></div><div><h4>What it led to</h4><p>A test set ready to run once the station agrees the setup.</p></div></div>
   </section>
 
-  <section id="handover">
-    <p class="eyebrow"><a class="phase-tag" href="index.html#lc-benefits">06 Benefits</a>Handover and lessons</p>
-    <h2 class="section-title">What the station needs to decide next</h2>
-    <p class="section-lede">An end-of-project report and handover pack that separate what was agreed from what is still a proposal.</p>
-    <div class="table-scroll">
-      <table>
-        <thead><tr><th>Ref</th><th>Open action</th><th>Proposed owner</th><th>Status</th></tr></thead>
-        <tbody>
-          <tr><td class="id">HO-01</td><td>Write the agreed workflow and approvals into one procedure</td><td>Management, Sales, Production</td><td><span class="chip pending">Open</span></td></tr>
-          <tr><td class="id">HO-02</td><td>Confirm booking fields and how enquiry, advert and approvals link</td><td>Advertising and Marketing</td><td><span class="chip pending">Open</span></td></tr>
-          <tr><td class="id">HO-03</td><td>Confirm break capacity, sequencing and conflict rules</td><td>Production Manager</td><td><span class="chip fail">Decision needed</span></td></tr>
-          <tr><td class="id">HO-04</td><td>Verify the OneDrive folders, backup, access and file naming</td><td>Management, Production</td><td><span class="chip pending">Open</span></td></tr>
-          <tr><td class="id">HO-05</td><td>Decide whether to adopt the prototype board in the station's workspace</td><td>Management, Production</td><td><span class="chip fail">Decision needed</span></td></tr>
-          <tr><td class="id">HO-06</td><td>Assign owners, dates and a first review before the next campaign</td><td>Management</td><td><span class="chip pending">Open</span></td></tr>
-        </tbody>
-      </table>
+  <section class="more-cta">
+    <button class="btn btn-dark" type="button" data-more>More examples from this project</button>
+    <p>Inside: the business case, the use case diagram, and the handover actions with lessons learned.</p>
+  </section>
+
+  <dialog class="more" id="more" aria-labelledby="more-title">
+    <div class="more-bar"><h2 id="more-title">More examples from this project</h2><button class="more-close" type="button">Close ✕</button></div>
+    <div class="more-body">
+    <section id="business-case">
+      <p class="eyebrow"><a class="phase-tag" href="index.html#lc-initiation">01 Initiation</a>Business case</p>
+      <h2 class="section-title">Fix the tool they already use</h2>
+      <p class="section-lede">Three options compared on fit, benefit, effort and cost, with benefits to be measured in a pilot rather than claimed.</p>
+      <div class="options">
+        <div class="option">
+          <h4>1 · Keep the current approach</h4>
+          <p>No setup effort, but ownership, deadlines and approval checks stay unclear.</p>
+        </div>
+        <div class="option pick">
+          <span class="chip pass">Recommended</span>
+          <h4 style="margin-top:8px">2 · Standardise the existing Trello workflow</h4>
+          <p>Agree card fields, a named owner, next action and due date, and stage checklists for requirements and approvals. Builds on a tool the team already knows.</p>
+        </div>
+        <div class="option">
+          <h4>3 · Introduce a separate system</h4>
+          <p>Could add reporting and automation, but needs selection, migration, training and subscriptions. The evidence did not justify it for one campaign.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="use-case">
+      <p class="eyebrow"><a class="phase-tag" href="index.html#lc-design">03 Design</a>Use cases</p>
+      <h2 class="section-title">Who does what in the new workflow</h2>
+      <figure class="figure">
+        <div class="img-wrap" data-zoom><img src="assets/radio-ramadan/to-be-use-case.png" alt="To-be UML use case diagram for Radio Ramadan advertising and sponsorship" loading="lazy"></div>
+        <figcaption><b>To-be use case diagram (UML)</b>Nineteen use cases in three groups (enquiry and booking, advert production and approval, and broadcast scheduling and oversight) across five actors. Each use case became a user story.</figcaption>
+      </figure>
+    </section>
+
+    <section id="handover">
+      <p class="eyebrow"><a class="phase-tag" href="index.html#lc-benefits">06 Benefits</a>Handover and lessons</p>
+      <h2 class="section-title">What the station needs to decide next</h2>
+      <p class="section-lede">An end-of-project report and handover pack that separate what was agreed from what is still a proposal.</p>
+      <div class="table-scroll">
+        <table>
+          <thead><tr><th>Ref</th><th>Open action</th><th>Proposed owner</th><th>Status</th></tr></thead>
+          <tbody>
+            <tr><td class="id">HO-01</td><td>Write the agreed workflow and approvals into one procedure</td><td>Management, Sales, Production</td><td><span class="chip pending">Open</span></td></tr>
+            <tr><td class="id">HO-02</td><td>Confirm booking fields and how enquiry, advert and approvals link</td><td>Advertising and Marketing</td><td><span class="chip pending">Open</span></td></tr>
+            <tr><td class="id">HO-03</td><td>Confirm break capacity, sequencing and conflict rules</td><td>Production Manager</td><td><span class="chip fail">Decision needed</span></td></tr>
+            <tr><td class="id">HO-04</td><td>Verify the OneDrive folders, backup, access and file naming</td><td>Management, Production</td><td><span class="chip pending">Open</span></td></tr>
+            <tr><td class="id">HO-05</td><td>Decide whether to adopt the prototype board in the station's workspace</td><td>Management, Production</td><td><span class="chip fail">Decision needed</span></td></tr>
+            <tr><td class="id">HO-06</td><td>Assign owners, dates and a first review before the next campaign</td><td>Management</td><td><span class="chip pending">Open</span></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="lessons" style="margin-top:22px">
+        <div><h4>What went well</h4><ul><li>Process maps, use cases and stories made roles and approval points easy to discuss</li><li>Building on Trello avoided assuming a new system was needed</li></ul></div>
+        <div><h4>What was hard</h4><ul><li>No baseline existed for delays, rework or workload</li><li>Live adoption depends on the station's own decision and owners</li></ul></div>
+        <div><h4>What I'd do next time</h4><ul><li>Agree a business owner and required fields before piloting</li><li>Set baseline measures, then sample live cards weekly</li><li>Run the 14 scenarios once the setup is agreed</li></ul></div>
+      </div>
+    </section>
     </div>
-    <div class="lessons" style="margin-top:22px">
-      <div><h4>What went well</h4><ul><li>Process maps, use cases and stories made roles and approval points easy to discuss</li><li>Building on Trello avoided assuming a new system was needed</li></ul></div>
-      <div><h4>What was hard</h4><ul><li>No baseline existed for delays, rework or workload</li><li>Live adoption depends on the station's own decision and owners</li></ul></div>
-      <div><h4>What I'd do next time</h4><ul><li>Agree a business owner and required fields before piloting</li><li>Set baseline measures, then sample live cards weekly</li><li>Run the 14 scenarios once the setup is agreed</li></ul></div>
-    </div>
+  </dialog>
+
+  <section id="reflection">
+    <p class="eyebrow">Reflection</p>
+    <h2 class="section-title">What I’d do differently</h2>
+    <div class="callout"><p>Next time I’d agree a business owner and the required fields before piloting, and set baseline measures first. With no baseline for delays or rework, I can’t yet show a benefit.</p><p class="more-link">The full lessons learned and open actions are in <a href="#handover">More examples</a>.</p></div>
   </section>
 
   <section>
@@ -279,9 +290,9 @@
 <footer class="site-footer">
   <div class="wrap">
     <span>© 2026 Adam Khan · Business Analyst</span>
-    <span><a href="https://www.linkedin.com/in/akhans">LinkedIn</a></span>
+    <span><a href="mailto:adamkhan7867@gmail.com">Email</a> · <a href="https://www.linkedin.com/in/akhans">LinkedIn</a></span>
   </div>
 </footer>
-<script src="main.js?v=5"></script>
+<script src="main.js?v=6"></script>
 </body>
 </html>
