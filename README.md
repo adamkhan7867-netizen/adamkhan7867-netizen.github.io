@@ -5,4 +5,4 @@ Static portfolio site (HTML, CSS and JavaScript with no build step), hosted on G
 - `index.html`: portfolio home
 - `caldwell.html`: CRM and onboarding transformation case study
 - `radio-ramadan.html`: advertising and sponsorship workflow case study
-- `resume.html`: resume
+- `thales.html`: Thales UK human-machine teaming and optical process discovery case study
