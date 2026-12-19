@@ -5,6 +5,11 @@ document.querySelectorAll('.nav-toggle').forEach(btn => {
     const open = nav.classList.toggle('open');
     btn.setAttribute('aria-expanded', open);
   });
+  // close the menu after a same-page jump (e.g. Contact), which doesn't reload the page
+  document.querySelectorAll('.nav a').forEach(a => a.addEventListener('click', () => {
+    document.querySelector('.nav').classList.remove('open');
+    btn.setAttribute('aria-expanded', 'false');
+  }));
 });
 
 // Lightbox for diagrams and wireframes
