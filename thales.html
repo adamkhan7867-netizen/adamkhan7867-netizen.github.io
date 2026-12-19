@@ -59,7 +59,7 @@
 </div>
 
 <nav class="subnav" aria-label="Sections">
-  <div class="wrap"><a href="#problem">Problem</a><a href="#workshops">Stakeholder workshops</a><a href="#mapping">Process and journey mapping</a><a href="#prototyping">Gap analysis and prototyping</a><a href="#traceability">Traceability</a><a href="#outcome">Outcome</a><a href="#artefacts">Artefacts</a><a href="#reflection">Reflection</a></div>
+  <div class="wrap"><a href="#problem">Problem</a><a href="#workshops">Stakeholder workshops</a><a href="#mapping">Process and journey mapping</a><a href="#prototyping">Gap analysis and prototyping</a><a href="#traceability">Traceability</a><a href="#outcome">Outcome</a><a href="#reflection">Reflection</a></div>
 </nav>
 
 <main class="wrap">
@@ -74,38 +74,71 @@
     <p class="eyebrow"><a class="phase-tag" href="index.html#lc-initiation">01 Initiation</a>Approach, step 1</p>
     <h2 class="section-title">Stakeholder workshops</h2>
     <p class="section-lede">I co-led in-person design-thinking sessions and remote Miro and Teams workshops with project sponsors, SMEs, researchers and developers, so everyone agreed how the system workflows should run before anything was designed.</p>
+
+    <figure class="figure">
+      <div class="img-wrap" data-zoom><img src="assets/thales/stakeholder-map.png" alt="Stakeholder map for the Mission Planner: consortium partners, the internal team and eight user roles, with a power and interest grid" loading="lazy"></div>
+      <figcaption><b>Stakeholder map and power/interest grid</b>Original file, early 2020. I grouped everyone around the Mission Planner into three groups: the six consortium partners (Catapult, Wootzano Ltd, Robotics at the University of Manchester, Robotics at the Royal College of Art, Thales UK and Computer Science at Royal Holloway, University of London), the internal team, and eight user roles from drone and boat operators to rope access technicians. The colour tags place each group on the power/interest grid, which set who we managed closely and who we kept informed.</figcaption>
+    </figure>
   </section>
 
   <section id="mapping">
     <p class="eyebrow"><a class="phase-tag" href="index.html#lc-planning">02 Planning</a>Approach, step 2</p>
     <h2 class="section-title">Process and journey mapping</h2>
     <p class="section-lede">I mapped the end-to-end human-machine workflows as As-Is and To-Be models. Seeing them side by side showed the handoff problems and technical dependencies early, while they could still be discussed before build decisions were made.</p>
+
+    <h3>Process maps: as-is and to-be</h3>
+    <p>I redrew these for this case study. I mapped how a joint turbine repair runs today and how it should run with the Mission Planner. Red marks where the current process breaks down: details gathered by hand, flights replanned by hand when conditions change, and updates passed by voice. In the to-be, one shared plan is checked against safety limits, both crews confirm it, and everyone sees the same live picture.</p>
+    <figure class="figure">
+      <div class="img-wrap" data-zoom><img src="assets/thales/process-as-is.jpg" alt="As-is swimlane map of a joint turbine repair across the operations planner, drone operator and turbine technician, with breakdown points in red" loading="lazy"></div>
+      <figcaption><b>As-is: joint turbine repair</b>Separate plans, a manual replan loop and voice-only updates.</figcaption>
+    </figure>
+    <figure class="figure">
+      <div class="img-wrap" data-zoom><img src="assets/thales/process-to-be.jpg" alt="To-be swimlane map: one shared plan checked by planning software, confirmed by both crews, with a live shared picture and a safe-state stop" loading="lazy"></div>
+      <figcaption><b>To-be: joint turbine repair</b>One shared plan, automatic limit checks and a safe stop that sends the drone to a safe state and triggers a replan.</figcaption>
+    </figure>
   </section>
 
   <section id="prototyping">
     <p class="eyebrow"><a class="phase-tag" href="index.html#lc-design">03 Design</a>Approach, step 3</p>
     <h2 class="section-title">Gap analysis and prototyping</h2>
     <p class="section-lede">I documented requirements and personas, built annotated Balsamiq wireframes from the gap analysis findings, and ran structured user testing with engineering teams working in Agile sprints. Findings from each round fed the next design iteration.</p>
+
+    <h3>Requirements sketches</h3>
+    <p>Before any wireframe, I sketched each screen and numbered every element with a note on what it had to do and why. The notes record requirements, such as an asset status button that turns green, amber or red, and open questions, such as "need a discussion on what data will be shown".</p>
+    <div class="gallery">
+      <button data-zoom><img src="assets/thales/sketch-overview.jpg" alt="Hand sketch: overview of the home screen with numbered elements" loading="lazy"><span>Screen overview, numbered</span></button>
+      <button data-zoom><img src="assets/thales/sketch-asset-status.jpg" alt="Hand sketch: asset status dropdown for USV, UAV and Bladebug with notes" loading="lazy"><span>Asset status dropdown</span></button>
+      <button data-zoom><img src="assets/thales/sketch-data.jpg" alt="Hand sketch: data screen split by USV, UAV, Bladebug and All" loading="lazy"><span>Data screen</span></button>
+    </div>
+
+    <h3>Balsamiq wireframes</h3>
+    <p>I turned the sketches into annotated Balsamiq wireframes so the team and the consortium could review one shared version. Each screen keeps the numbered requirements from the sketches. The sketches and wireframes are original files from early 2020; the Thales logo and footer are blurred.</p>
+    <div class="gallery">
+      <button data-zoom><img src="assets/thales/wireframe-plan.jpg" alt="Wireframe: Plan home screen with ARM button, asset controls and map" loading="lazy"><span>Plan (home screen)</span></button>
+      <button data-zoom><img src="assets/thales/wireframe-mission.jpg" alt="Wireframe: Mission screen with progress bar" loading="lazy"><span>Mission</span></button>
+      <button data-zoom><img src="assets/thales/wireframe-arm.jpg" alt="Wireframe: Armed state with red DISARM button" loading="lazy"><span>Arm and disarm</span></button>
+      <button data-zoom><img src="assets/thales/wireframe-status.jpg" alt="Wireframe: Status menu showing USV, UAV and Bladebug status" loading="lazy"><span>Asset status menu</span></button>
+    </div>
   </section>
 
   <section id="traceability">
     <p class="eyebrow"><a class="phase-tag" href="index.html#lc-design">03 Design</a>Traceability</p>
     <h2 class="section-title">Every requirement, with the reason behind it</h2>
-    <p class="section-lede">I built this table for the case study from my numbered sketch notes and the notes I wrote on the Balsamiq wireframes in 2020. Each requirement keeps the reason I recorded at the time. Two were still open, and I flagged them rather than guessing.</p>
+    <p class="section-lede">I built this table for the case study from my numbered sketch notes and the notes I wrote on the Balsamiq wireframes in 2020. Each requirement is written as what the system should do and why, using the reason I recorded at the time. Two were still open, and I flagged them rather than guessing.</p>
     <div class="table-scroll">
       <table>
-        <thead><tr><th>ID</th><th>Requirement</th><th>Why (from my notes)</th><th>Source</th><th>Status</th></tr></thead>
+        <thead><tr><th>ID</th><th>Requirement</th><th>Source</th><th>Status</th></tr></thead>
         <tbody>
-          <tr><td class="id">R-01</td><td>Show each asset's status (USV, UAV, Bladebug) in green, amber or red.</td><td>Operators should read status at a glance. Stick to the traffic-light model and avoid extra colours or flashing alarms.</td><td>Asset status sketch; wireframe p.8</td><td><span class="chip">Designed</span></td></tr>
-          <tr><td class="id">R-02</td><td>The status button shows the asset in operation now, for example Bladebug while it is repairing.</td><td>The operator needs to know which asset is active at any moment.</td><td>Asset status sketch</td><td><span class="chip">Designed</span></td></tr>
-          <tr><td class="id">R-03</td><td>Connection status stays top right on every screen.</td><td>Confirms everything is connected, and tells the user about changes in state or errors.</td><td>Overview sketch; wireframes p.1 and p.8</td><td><span class="chip">Designed</span></td></tr>
-          <tr><td class="id">R-04</td><td>Arm and disarm in one click.</td><td>Reduces cognitive load when starting a mission or stepping into one in progress.</td><td>Wireframes p.1 and p.7</td><td><span class="chip">Designed</span></td></tr>
-          <tr><td class="id">R-05</td><td>Plan, Mission and Data sit on separate tabs.</td><td>More screens, but less on each, so less information overload.</td><td>Overview sketch; wireframe p.2</td><td><span class="chip">Designed</span></td></tr>
-          <tr><td class="id">R-06</td><td>Search the map for assets.</td><td>Cuts the time spent locating them.</td><td>Wireframe p.4</td><td><span class="chip">Designed</span></td></tr>
-          <tr><td class="id">R-07</td><td>Turn map layers on and off.</td><td>Lets the operator focus on what matters at that moment.</td><td>Overview sketch; wireframe p.4</td><td><span class="chip">Designed</span></td></tr>
-          <tr><td class="id">R-08</td><td>Map icons match everyday map apps.</td><td>No new learning curve for the operator.</td><td>Wireframe p.3</td><td><span class="chip">Designed</span></td></tr>
-          <tr><td class="id">R-09</td><td>Choosing an asset opens a contact page for its operator.</td><td>Noted as a need; the screen itself was left for later.</td><td>Asset status sketch</td><td><span class="chip pending">Open</span></td></tr>
-          <tr><td class="id">R-10</td><td>The Data screen shows USV, UAV, Bladebug or All, split or one at a time.</td><td>Mission data is used to review assets and mission success. What data to show was still to be agreed.</td><td>Data sketch; wireframe p.4</td><td><span class="chip pending">Open</span></td></tr>
+          <tr><td class="id">R-01</td><td>The mission planner should show each asset's status (USV, UAV, Bladebug) in green, amber or red, with no extra colours or flashing alarms, so that operators can read status at a glance.</td><td>Asset status sketch; wireframe p.8</td><td><span class="chip">Designed</span></td></tr>
+          <tr><td class="id">R-02</td><td>The status button should show the asset in operation now, for example Bladebug while it is repairing, so that the operator always knows which asset is active.</td><td>Asset status sketch</td><td><span class="chip">Designed</span></td></tr>
+          <tr><td class="id">R-03</td><td>The mission planner should show connection status top right on every screen so that the user can confirm everything is connected and see changes in state or errors.</td><td>Overview sketch; wireframes p.1 and p.8</td><td><span class="chip">Designed</span></td></tr>
+          <tr><td class="id">R-04</td><td>The operator should be able to arm and disarm an asset in one click so that starting a mission, or stepping into one in progress, carries less cognitive load.</td><td>Wireframes p.1 and p.7</td><td><span class="chip">Designed</span></td></tr>
+          <tr><td class="id">R-05</td><td>The mission planner should put Plan, Mission and Data on separate tabs so that each screen holds less and the operator avoids information overload.</td><td>Overview sketch; wireframe p.2</td><td><span class="chip">Designed</span></td></tr>
+          <tr><td class="id">R-06</td><td>The map should let the operator search for assets so that less time is spent locating them.</td><td>Wireframe p.4</td><td><span class="chip">Designed</span></td></tr>
+          <tr><td class="id">R-07</td><td>The map should let the operator turn layers on and off so that they can focus on what matters at that moment.</td><td>Overview sketch; wireframe p.4</td><td><span class="chip">Designed</span></td></tr>
+          <tr><td class="id">R-08</td><td>The map should use icons that match everyday map apps so that the operator has no new learning curve.</td><td>Wireframe p.3</td><td><span class="chip">Designed</span></td></tr>
+          <tr><td class="id">R-09</td><td>Choosing an asset should open a contact page for its operator so that the user can reach the person running it.</td><td>Asset status sketch</td><td><span class="chip pending">Open</span><br><small>Screen left for later</small></td></tr>
+          <tr><td class="id">R-10</td><td>The Data screen should show USV, UAV, Bladebug or All, split or one at a time, so that the team can review each asset and judge mission success.</td><td>Data sketch; wireframe p.4</td><td><span class="chip pending">Open</span><br><small>Data to show not yet agreed</small></td></tr>
         </tbody>
       </table>
     </div>
@@ -120,45 +153,6 @@
       <li><b>Clear stakeholder ownership.</b> Mapped six consortium partners, the internal team and eight user roles, and set who to manage closely and who to keep informed.</li>
       <li><b>Risks raised early.</b> Open questions, such as what data operators need on screen, were surfaced before build decisions were made.</li>
     </ul></div>
-  </section>
-
-  <section id="artefacts">
-    <p class="eyebrow">Artefacts</p>
-    <h2 class="section-title">The working files: stakeholder map, process maps, sketches and wireframes</h2>
-    <p class="section-lede">The stakeholder map, sketches and wireframes are original files from the Mission Planner work in early 2020. I redrew the process maps for this case study. The Thales logo and footer are blurred in the wireframes.</p>
-
-    <figure class="figure">
-      <div class="img-wrap" data-zoom><img src="assets/thales/stakeholder-map.png" alt="Stakeholder map for the Mission Planner: consortium partners, the internal team and eight user roles, with a power and interest grid" loading="lazy"></div>
-      <figcaption><b>Stakeholder map and power/interest grid</b>I grouped everyone around the Mission Planner into three groups: the six consortium partners (Catapult, Wootzano Ltd, Robotics at the University of Manchester, Robotics at the Royal College of Art, Thales UK and Computer Science at Royal Holloway, University of London), the internal team, and eight user roles from drone and boat operators to rope access technicians. The colour tags place each group on the power/interest grid, which set who we managed closely and who we kept informed.</figcaption>
-    </figure>
-
-    <h3>Process maps: as-is and to-be</h3>
-    <p>I mapped how a joint turbine repair runs today and how it should run with the Mission Planner. Red marks where the current process breaks down: details gathered by hand, flights replanned by hand when conditions change, and updates passed by voice. In the to-be, one shared plan is checked against safety limits, both crews confirm it, and everyone sees the same live picture.</p>
-    <figure class="figure">
-      <div class="img-wrap" data-zoom><img src="assets/thales/process-as-is.jpg" alt="As-is swimlane map of a joint turbine repair across the operations planner, drone operator and turbine technician, with breakdown points in red" loading="lazy"></div>
-      <figcaption><b>As-is: joint turbine repair</b>Separate plans, a manual replan loop and voice-only updates.</figcaption>
-    </figure>
-    <figure class="figure">
-      <div class="img-wrap" data-zoom><img src="assets/thales/process-to-be.jpg" alt="To-be swimlane map: one shared plan checked by planning software, confirmed by both crews, with a live shared picture and a safe-state stop" loading="lazy"></div>
-      <figcaption><b>To-be: joint turbine repair</b>One shared plan, automatic limit checks and a safe stop that sends the drone to a safe state and triggers a replan.</figcaption>
-    </figure>
-
-    <h3>Requirements sketches</h3>
-    <p>Before any wireframe, I sketched each screen and numbered every element with a note on what it had to do and why. The notes record requirements, such as an asset status button that turns green, amber or red, and open questions, such as "need a discussion on what data will be shown".</p>
-    <div class="gallery">
-      <button data-zoom><img src="assets/thales/sketch-overview.jpg" alt="Hand sketch: overview of the home screen with numbered elements" loading="lazy"><span>Screen overview, numbered</span></button>
-      <button data-zoom><img src="assets/thales/sketch-asset-status.jpg" alt="Hand sketch: asset status dropdown for USV, UAV and Bladebug with notes" loading="lazy"><span>Asset status dropdown</span></button>
-      <button data-zoom><img src="assets/thales/sketch-data.jpg" alt="Hand sketch: data screen split by USV, UAV, Bladebug and All" loading="lazy"><span>Data screen</span></button>
-    </div>
-
-    <h3>Balsamiq wireframes</h3>
-    <p>I turned the sketches into annotated Balsamiq wireframes so the team and the consortium could review one shared version. Each screen keeps the numbered requirements from the sketches.</p>
-    <div class="gallery">
-      <button data-zoom><img src="assets/thales/wireframe-plan.jpg" alt="Wireframe: Plan home screen with ARM button, asset controls and map" loading="lazy"><span>Plan (home screen)</span></button>
-      <button data-zoom><img src="assets/thales/wireframe-mission.jpg" alt="Wireframe: Mission screen with progress bar" loading="lazy"><span>Mission</span></button>
-      <button data-zoom><img src="assets/thales/wireframe-arm.jpg" alt="Wireframe: Armed state with red DISARM button" loading="lazy"><span>Arm and disarm</span></button>
-      <button data-zoom><img src="assets/thales/wireframe-status.jpg" alt="Wireframe: Status menu showing USV, UAV and Bladebug status" loading="lazy"><span>Asset status menu</span></button>
-    </div>
   </section>
 
   <section id="reflection">
