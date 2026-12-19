@@ -47,11 +47,28 @@
   </article>
 </div>
 
+<div class="wrap">
+  <div class="phase-strip" aria-label="Lifecycle at a glance">
+    <a class="ps-item" href="#problem"><span class="lc-badge">01</span><span class="ps-name">Initiation</span><span class="ps-what">Problem, workshops, stakeholder map</span><span class="chip pass">Done</span></a>
+    <a class="ps-item" href="#mapping"><span class="lc-badge">02</span><span class="ps-name">Planning</span><span class="ps-what">As-is and to-be process maps</span><span class="chip pass">Done</span></a>
+    <a class="ps-item" href="#traceability"><span class="lc-badge">03</span><span class="ps-name">Design</span><span class="ps-what">Sketches, wireframes, 10 traced requirements</span><span class="chip pass">Done</span></a>
+    <a class="ps-item" href="#outcome"><span class="lc-badge">04</span><span class="ps-name">Delivery</span><span class="ps-what">Built by the consortium engineers; no build files kept</span><span class="chip muted">Not shown</span></a>
+    <a class="ps-item" href="#outcome"><span class="lc-badge">05</span><span class="ps-name">UAT</span><span class="ps-what">User testing ran; no results kept</span><span class="chip muted">Not shown</span></a>
+    <a class="ps-item" href="#outcome"><span class="lc-badge">06</span><span class="ps-name">Benefits</span><span class="ps-what">Not measured by me</span><span class="chip muted">Not shown</span></a>
+  </div>
+</div>
+
 <nav class="subnav" aria-label="Sections">
-  <div class="wrap"><a href="#workshops">Stakeholder workshops</a><a href="#mapping">Process and journey mapping</a><a href="#prototyping">Gap analysis and prototyping</a><a href="#outcome">Outcome</a><a href="#artefacts">Artefacts</a><a href="#reflection">Reflection</a></div>
+  <div class="wrap"><a href="#problem">Problem</a><a href="#workshops">Stakeholder workshops</a><a href="#mapping">Process and journey mapping</a><a href="#prototyping">Gap analysis and prototyping</a><a href="#traceability">Traceability</a><a href="#outcome">Outcome</a><a href="#artefacts">Artefacts</a><a href="#reflection">Reflection</a></div>
 </nav>
 
 <main class="wrap">
+
+  <section id="problem">
+    <p class="eyebrow"><a class="phase-tag" href="index.html#lc-initiation">01 Initiation</a>Problem</p>
+    <h2 class="section-title">Three crews, three plans, one repair</h2>
+    <div class="callout"><p><b>The problem</b> of planning a joint turbine repair from separate plans, replanning flights by hand when conditions change, and passing updates by voice <b>affects</b> the operations planner, the drone operators and the turbine technicians. <b>The impact is</b> that crews can end up working from different information at the moment conditions change. <b>A successful solution would</b> give everyone one shared plan, checked against safety limits, confirmed by both crews and visible live to all of them.</p></div>
+  </section>
 
   <section id="workshops">
     <p class="eyebrow"><a class="phase-tag" href="index.html#lc-initiation">01 Initiation</a>Approach, step 1</p>
@@ -71,12 +88,35 @@
     <p class="section-lede">I documented requirements and personas, built annotated Balsamiq wireframes from the gap analysis findings, and ran structured user testing with engineering teams working in Agile sprints. Findings from each round fed the next design iteration.</p>
   </section>
 
+  <section id="traceability">
+    <p class="eyebrow"><a class="phase-tag" href="index.html#lc-design">03 Design</a>Traceability</p>
+    <h2 class="section-title">Every requirement, with the reason behind it</h2>
+    <p class="section-lede">I built this table for the case study from my numbered sketch notes and the notes I wrote on the Balsamiq wireframes in 2020. Each requirement keeps the reason I recorded at the time. Two were still open, and I flagged them rather than guessing.</p>
+    <div class="table-scroll">
+      <table>
+        <thead><tr><th>ID</th><th>Requirement</th><th>Why (from my notes)</th><th>Source</th><th>Status</th></tr></thead>
+        <tbody>
+          <tr><td class="id">R-01</td><td>Show each asset's status (USV, UAV, Bladebug) in green, amber or red.</td><td>Operators should read status at a glance. Stick to the traffic-light model and avoid extra colours or flashing alarms.</td><td>Asset status sketch; wireframe p.8</td><td><span class="chip">Designed</span></td></tr>
+          <tr><td class="id">R-02</td><td>The status button shows the asset in operation now, for example Bladebug while it is repairing.</td><td>The operator needs to know which asset is active at any moment.</td><td>Asset status sketch</td><td><span class="chip">Designed</span></td></tr>
+          <tr><td class="id">R-03</td><td>Connection status stays top right on every screen.</td><td>Confirms everything is connected, and tells the user about changes in state or errors.</td><td>Overview sketch; wireframes p.1 and p.8</td><td><span class="chip">Designed</span></td></tr>
+          <tr><td class="id">R-04</td><td>Arm and disarm in one click.</td><td>Reduces cognitive load when starting a mission or stepping into one in progress.</td><td>Wireframes p.1 and p.7</td><td><span class="chip">Designed</span></td></tr>
+          <tr><td class="id">R-05</td><td>Plan, Mission and Data sit on separate tabs.</td><td>More screens, but less on each, so less information overload.</td><td>Overview sketch; wireframe p.2</td><td><span class="chip">Designed</span></td></tr>
+          <tr><td class="id">R-06</td><td>Search the map for assets.</td><td>Cuts the time spent locating them.</td><td>Wireframe p.4</td><td><span class="chip">Designed</span></td></tr>
+          <tr><td class="id">R-07</td><td>Turn map layers on and off.</td><td>Lets the operator focus on what matters at that moment.</td><td>Overview sketch; wireframe p.4</td><td><span class="chip">Designed</span></td></tr>
+          <tr><td class="id">R-08</td><td>Map icons match everyday map apps.</td><td>No new learning curve for the operator.</td><td>Wireframe p.3</td><td><span class="chip">Designed</span></td></tr>
+          <tr><td class="id">R-09</td><td>Choosing an asset opens a contact page for its operator.</td><td>Noted as a need; the screen itself was left for later.</td><td>Asset status sketch</td><td><span class="chip pending">Open</span></td></tr>
+          <tr><td class="id">R-10</td><td>The Data screen shows USV, UAV, Bladebug or All, split or one at a time.</td><td>Mission data is used to review assets and mission success. What data to show was still to be agreed.</td><td>Data sketch; wireframe p.4</td><td><span class="chip pending">Open</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
   <section id="outcome">
     <p class="eyebrow">Outcome</p>
     <h2 class="section-title">Agreed requirements, traceable to user needs</h2>
     <div class="callout"><ul>
       <li><b>A defined future process.</b> Replaced a repair workflow run on separate plans, manual replanning and voice updates with a to-be process built on one shared plan, automatic safety-limit checks and a live picture for every crew.</li>
-      <li><b>Traceable requirements.</b> Every screen carried numbered requirements, each tied to a persona, pain point or workshop finding, so engineering could see why each feature existed.</li>
+      <li><b>Traceable requirements.</b> Every screen carried numbered requirements, each with the reason behind it, so engineering could see why each feature existed (see the <a href="#traceability">traceability table</a>).</li>
       <li><b>Clear stakeholder ownership.</b> Mapped six consortium partners, the internal team and eight user roles, and set who to manage closely and who to keep informed.</li>
       <li><b>Risks raised early.</b> Open questions, such as what data operators need on screen, were surfaced before build decisions were made.</li>
     </ul></div>
